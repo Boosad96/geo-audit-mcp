@@ -1,11 +1,21 @@
-# geo-audit-mcp
+# GEO Audit MCP — Free AI Search Visibility Checker for ChatGPT, Perplexity, Gemini & Google AI
 
-Audit a web page for generative engine optimization (GEO) and answer engine optimization (AEO). The CLI and the Model Context Protocol (MCP) server share twelve checks. Each result includes evidence and a suggested fix. Uses only Node.js built-ins.
+**Will ChatGPT, Perplexity, Gemini and Google AI cite your website — or your competitor?**
+
+Free, open-source **generative engine optimization (GEO)** and **answer engine optimization (AEO)** audit tool. Check your site's AI-search readiness in seconds: llms.txt, AI crawler access (GPTBot, ClaudeBot, PerplexityBot, Google-Extended), JSON-LD schema, sameAs, FAQ, sitemap, Google Preferred Sources — scored 0–100 with paste-ready fixes.
 
 > [!IMPORTANT]
-> **[Join the premium waitlist](https://github.com/Boosad96/geo-audit-mcp/issues/1)** by commenting on the issue. If you find the project useful, [star the repository](https://github.com/Boosad96/geo-audit-mcp).
+> **▶ [Try the free live GEO Score tool — no install](https://geo-score.agentid-mints.workers.dev)** — enter any domain, get an instant score, shareable report and live badge.
 >
-> The CLI and MCP server are free and open source under the [MIT license](LICENSE). A hosted version is coming with a free tier and [planned premium tiers](docs/pricing.md) at ₹499, ₹1,499 and ₹4,999. Razorpay isn’t live yet. Checkout is unavailable.
+> **Premium hosted monitoring is LIVE** — weekly real citation tracking in ChatGPT / Gemini / Perplexity, competitor share-of-voice, alerts, PDF reports:
+> - **Starter ₹499/mo** (1 site) — [Pay with Razorpay](https://rzp.io/rzp/bvdxckui)
+> - **Pro ₹1,499/mo** (5 sites) — [Pay with Razorpay](https://rzp.io/rzp/kEK3MsIU)
+> - **Agency ₹4,999/mo** (25 sites, white-label) — [Pay with Razorpay](https://rzp.io/rzp/JJBOBIs)
+>
+> UPI, cards, netbanking and international cards accepted. After payment, reply to the Razorpay receipt with your domain(s) for activation. The CLI/MCP below stays free forever (MIT). ⭐ Star if it helped your site get cited.
+
+## Keywords
+GEO audit · AEO checker · AI search visibility · llms.txt checker · ChatGPT citations · Perplexity SEO · Gemini SEO · Google AI Overviews optimization · MCP server · AI crawler robots.txt · schema audit · generative engine optimization tool · answer engine optimization tool
 
 ## Quick start
 
@@ -85,4 +95,4 @@ Run manually with `geo-audit serve`. The server accepts newline-delimited JSON-R
 | geo_fixes | `{"url":"https://example.com"}` | Read-only preview of actions and drafts |
 | geo_compare | `{"url":"https://example.com","otherUrl":"https://example.org"}` | Scores, delta and status pairs |
 
-[Agent skill](skills/SKILL.md) · [Planned pricing](docs/pricing.md) · [MIT license](LICENSE)
+[Agent skill](skills/SKILL.md) · [Premium pricing](docs/pricing.md) · [MIT license](LICENSE)
