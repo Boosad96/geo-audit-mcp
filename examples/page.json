@@ -1,0 +1,6 @@
+{
+  "url": "https://example.com/guides",
+  "html": "<head><title>Field guides</title><meta name='description' content='Browse pocket guides to regional birds.'><link rel='canonical' href='/guides'></head><body><h1>Field guides</h1><h2>FAQ</h2><p>How many guides are available? We publish 12 regional guides.</p></body>",
+  "robots": "User-agent: *\nAllow: /",
+  "sitemap": "<urlset><url><loc>https://example.com/guides</loc></url></urlset>"
+}

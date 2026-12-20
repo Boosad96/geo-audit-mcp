@@ -1,0 +1,25 @@
+https://example.com/guides • 50/100
+FAIL llms — H1 false, 0 Markdown links
+  Publish /llms.txt with a heading, quoted summary and key links.
+PASS robots — No blocks for GPTBot, ClaudeBot, PerplexityBot, Google-Extended
+  Review path restrictions and allow public content for intended crawlers.
+PASS sitemap — urlset with absolute location
+  Serve a sitemap with absolute URLs at /sitemap.xml or declare it in robots.txt.
+FAIL jsonld — 0 typed objects, 0 invalid scripts
+  Add valid Schema.org JSON-LD describing the page.
+FAIL sameAs — 0 entity links
+  Link verified profiles via sameAs on the entity.
+PASS metadata — Title 12, description 39 characters
+  Write a concise title and unique meta description.
+PASS headings — 1 H1, outline 1-2
+  Use one H1 and nest subheadings without skipping levels.
+WARN faq — Visible FAQ marker true, FAQ schema false
+  Publish useful questions and answers with matching FAQPage markup.
+FAIL depth — 13 words, number or source link true
+  Add specific claims, primary sources and supporting detail.
+WARN sharing — Canonical /guides, missing og:title, og:description, og:url, og:image
+  Set a canonical URL and og:title, og:description, og:url and og:image.
+FAIL preferred — No source preference link
+  If eligible, add a Google Preferred Sources badge linking to your source.
+PASS https — https:
+  Serve over HTTPS and redirect HTTP requests.

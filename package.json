@@ -1,0 +1,10 @@
+{
+  "name": "geo-audit-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency GEO and AEO audits for the CLI and MCP",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "geo-audit": "bin/geo.js" },
+  "scripts": { "test": "node --test", "start": "node src/server.js" }
+}
