@@ -1,12 +1,13 @@
-# Planned freemium pricing
+# Pricing — GEO / AEO AI Search Visibility Monitoring
 
-The MIT-licensed CLI and MCP server are free to run. Proposed hosted offerings are under consideration.
+**Free:** MIT CLI/MCP in this repo + [live GEO Score tool](https://geo-score.agentid-mints.workers.dev) (instant score, report, badge).
 
-| Tier | Proposed price | Planned use |
-| --- | ---: | --- |
-| Free | ₹0 | Local audits, comparisons and draft fixes |
-| Starter | ₹499 | Scheduled checks for an individual site |
-| Pro | ₹1,499 | Multiple sites and score history |
-| Agency | ₹4,999 | Client reports and team workflows |
+**Premium hosted monitoring — LIVE via Razorpay** (weekly ChatGPT/Gemini/Perplexity citation tracking, competitor share-of-voice, alerts, PDF reports):
 
-Billing intervals and limits are undecided. Razorpay is planned and is not live. There is no checkout or payment integration.
+| Tier | Price | Sites | Checkout |
+| --- | ---: | ---: | --- |
+| Starter | ₹499/mo | 1 | https://rzp.io/rzp/bvdxckui |
+| Pro | ₹1,499/mo | 5 | https://rzp.io/rzp/kEK3MsIU |
+| Agency | ₹4,999/mo | 25, white-label | https://rzp.io/rzp/JJBOBIs |
+
+UPI/cards/netbanking/international cards. After payment reply to Razorpay receipt with domain(s) for activation.
