@@ -46,7 +46,7 @@ async function respond(line) {
           ? params.protocolVersion
           : versions[0],
         capabilities: { tools: {} },
-        serverInfo: { name: "geo-audit-mcp", version: "1.0.0" },
+        serverInfo: { name: "geo-audit-mcp", version: "0.1.0" },
       },
     });
   }

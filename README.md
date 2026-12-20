@@ -2,6 +2,11 @@
 
 Audit a web page for generative engine optimization (GEO) and answer engine optimization (AEO). The CLI and the Model Context Protocol (MCP) server share twelve checks. Each result includes evidence and a suggested fix. Uses only Node.js built-ins.
 
+> [!IMPORTANT]
+> **[Join the premium waitlist](https://github.com/Boosad96/geo-audit-mcp/issues/1)** by commenting on the issue. If you find the project useful, [star the repository](https://github.com/Boosad96/geo-audit-mcp).
+>
+> The CLI and MCP server are free and open source under the [MIT license](LICENSE). A hosted version is coming with a free tier and [planned premium tiers](docs/pricing.md) at ₹499, ₹1,499 and ₹4,999. Razorpay isn’t live yet. Checkout is unavailable.
+
 ## Quick start
 
 Use Node.js 22.12+ and Git. Run directly from the checkout or install the command globally from the local directory.
