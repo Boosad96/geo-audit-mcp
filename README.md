@@ -8,9 +8,9 @@ Free, open-source **generative engine optimization (GEO)** and **answer engine o
 > **▶ [Try the free live GEO Score tool — no install](https://geo-score.agentid-mints.workers.dev)** — enter any domain, get an instant score, shareable report and live badge.
 >
 > **Premium hosted monitoring is LIVE** — weekly real citation tracking in ChatGPT / Gemini / Perplexity, competitor share-of-voice, alerts, PDF reports:
-> - **Starter ₹499/mo** (1 site) — [Pay with Razorpay](https://rzp.io/rzp/ADsQP1K)
-> - **Pro ₹1,499/mo** (5 sites) — [Pay with Razorpay](https://rzp.io/rzp/AIyC6cwD)
-> - **Agency ₹4,999/mo** (25 sites, white-label) — [Pay with Razorpay](https://rzp.io/rzp/VB8Gs5r9)
+> - **Starter ₹499/mo** (1 site) — [Pay with Razorpay](https://rzp.io/rzp/rTOsy5uV)
+> - **Pro ₹1,499/mo** (5 sites) — [Pay with Razorpay](https://rzp.io/rzp/XOTR1MNS)
+> - **Agency ₹6,999/mo (~$84)** (25 sites, white-label) — [Pay with Razorpay](https://rzp.io/rzp/q2QTNIg)
 >
 > UPI, cards, netbanking and international cards accepted. After payment, reply to the Razorpay receipt with your domain(s) for activation. The CLI/MCP below stays free forever (MIT). ⭐ Star if it helped your site get cited.
 
