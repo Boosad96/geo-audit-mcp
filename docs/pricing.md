@@ -8,6 +8,6 @@
 | --- | ---: | ---: | --- |
 | Starter | ₹499/mo | 1 | https://rzp.io/rzp/rTOsy5uV |
 | Pro | ₹1,499/mo | 5 | https://rzp.io/rzp/XOTR1MNS |
-| Agency | ₹6,999/mo (~$84) | 25, white-label | https://rzp.io/rzp/q2QTNIg |
+| Agency | ₹4,999/mo (~$60) | 25, white-label | https://rzp.io/rzp/q2QTNIg |
 
 UPI/cards/netbanking/international cards. After payment reply to Razorpay receipt with domain(s) for activation.
