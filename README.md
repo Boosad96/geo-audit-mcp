@@ -97,4 +97,4 @@ Run manually with `geo-audit serve`. The server accepts newline-delimited JSON-R
 
 [Agent skill](skills/SKILL.md) · [Premium pricing](docs/pricing.md) · [MIT license](LICENSE)
 
-> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://mcp-launch-kit.pages.dev/
+> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://kit.loopkit.site/
