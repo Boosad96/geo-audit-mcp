@@ -96,3 +96,5 @@ Run manually with `geo-audit serve`. The server accepts newline-delimited JSON-R
 | geo_compare | `{"url":"https://example.com","otherUrl":"https://example.org"}` | Scores, delta and status pairs |
 
 [Agent skill](skills/SKILL.md) · [Premium pricing](docs/pricing.md) · [MIT license](LICENSE)
+
+> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb
